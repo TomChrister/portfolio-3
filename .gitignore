@@ -21,3 +21,5 @@ npm-debug.log*
 skills-lock.json
 .vercel
 .env*
+
+design/
