@@ -12,6 +12,7 @@ export const productStack: StackItem[] = [
   { name: "React", logo: "https://cdn.simpleicons.org/react/61DAFB", description: { en: "Component architecture, hooks", no: "Komponentarkitektur, hooks" } },
   { name: "TypeScript", logo: "https://cdn.simpleicons.org/typescript/3178C6", description: { en: "Type-safe application code", no: "Typesikker applikasjonskode" } },
   { name: "JavaScript", logo: "https://cdn.simpleicons.org/javascript/F7DF1E", description: { en: "Core scripting language", no: "Grunnleggende skriptspråk" } },
+  { name: "Next.js", logo: "https://cdn.simpleicons.org/nextdotjs/ffffff", description: { en: "Full-stack React framework", no: "Fullstack React-rammeverk" } },
   { name: "HTML", logo: "https://cdn.simpleicons.org/html5/E34F26", description: { en: "Markup & semantics", no: "Markup og semantikk" } },
   { name: "CSS", logo: "https://cdn.simpleicons.org/css/663399", description: { en: "Styling & layout", no: "Styling og layout" } },
   { name: "Tailwind CSS", logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4", description: { en: "Utility-first styling", no: "Utility-first styling" } },
@@ -41,7 +42,6 @@ export const platformStack: StackItem[] = [
 // Extra logos for technologies used on individual projects that aren't part of
 // the two stack registries above.
 const extraLogos: Record<string, string> = {
-  "next.js": "https://cdn.simpleicons.org/nextdotjs/5EEAD4",
   "zod": "https://cdn.simpleicons.org/zod/408AFF",
   "claude sonnet 4.6 api": "https://cdn.simpleicons.org/anthropic/D97757",
   "vercel ai sdk": "https://cdn.simpleicons.org/vercel/ffffff",

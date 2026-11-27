@@ -72,14 +72,11 @@ export default function Hero() {
                     <CodeLine n={3}>
                         &nbsp;&nbsp;<Prop>location</Prop>: <Str>"Oslo, NO"</Str>,
                     </CodeLine>
-                    {commits !== null && (
-                        <CodeLine n={4}>
-                            &nbsp;&nbsp;<Prop>commits</Prop>: <span
-                            className="tabular-nums text-[#F59E6C]">{shown.toLocaleString("nb-NO")}</span>,{" "}
-                            <span className="text-[#4A5560]"></span>
-                        </CodeLine>
-                    )}
-                    <CodeLine n={commits !== null ? 5 : 4}>{"};"}</CodeLine>
+                    <CodeLine n={4}>
+                        &nbsp;&nbsp;<Prop>commits</Prop>: <span
+                        className="tabular-nums text-[#F59E6C]">{shown.toLocaleString("nb-NO")}</span>,
+                    </CodeLine>
+                    <CodeLine n={5}>{"};"}</CodeLine>
 
                     <h1 className="ml-0 mt-4 font-mono text-[28px] font-bold leading-tight tracking-tight text-ink sm:ml-10 sm:text-[44px]">
                         {t("hero.titleLine1")}
