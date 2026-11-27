@@ -6,7 +6,7 @@ function StackCell({ item }: { item: StackItem }) {
   const lang = i18n.resolvedLanguage === "en" ? "en" : "no";
 
   return (
-      <div className="flex items-center gap-3 bg-surface p-4 sm:p-[18px]">
+      <div className="flex min-w-0 items-center gap-2.5 bg-surface p-3 sm:gap-3 sm:p-[18px]">
         <img
             src={item.logo}
             alt={`${item.name} logo`}
@@ -36,14 +36,14 @@ export default function TechStack() {
           </p>
 
           <h3 className="mb-2 font-mono text-xs uppercase tracking-wide text-muted">{t("techStack.techStack")}</h3>
-          <div className="mb-8 grid grid-cols-1 gap-px overflow-hidden rounded-[10px] border border-border bg-border sm:grid-cols-3">
+          <div className="mb-8 grid grid-cols-2 gap-px overflow-hidden rounded-[10px] border border-border bg-border sm:grid-cols-3 [&>:last-child:nth-child(odd)]:col-span-2 sm:[&>:last-child:nth-child(odd)]:col-span-1">
             {productStack.map((item) => (
                 <StackCell key={item.name} item={item} />
             ))}
           </div>
 
           <h3 className="mb-2 font-mono text-xs uppercase tracking-wide text-muted">{t("techStack.ecosystem")}</h3>
-          <div className="grid grid-cols-1 gap-px overflow-hidden rounded-[10px] border border-border bg-border sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[10px] border border-border bg-border sm:grid-cols-3 [&>:last-child:nth-child(odd)]:col-span-2 sm:[&>:last-child:nth-child(odd)]:col-span-1">
             {platformStack.map((item) => (
                 <StackCell key={item.name} item={item} />
             ))}
